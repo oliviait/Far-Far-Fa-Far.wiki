@@ -13,11 +13,11 @@ animal battling craze that has slowly been taking over the world. Breed stronger
 ## The game's UI Mockup:
 <img width="750" height="512" alt="UI_Mockup" src="https://github.com/user-attachments/assets/b709c59a-ab35-4e60-a54f-5347228f5f69" />
 
-## Screenshots of your 1st milestone progress
+## Screenshots of our 1st milestone progress
 
 <br>
 
-## Lists of tasks you have finished
+## Lists of tasks we have finished
 1. Choosing the game's art style
 2. Game map Scene Demo
 3. Battle Scene Demo
