@@ -23,6 +23,7 @@ animal battling craze that has slowly been taking over the world. Breed stronger
 3. Battle Scene Demo
 4. Farm Hub Scene Demo
 5. Genetics logic
+6. We have chosen a colour palette (which will get updated with every change in the game)
 
 <br>
 
